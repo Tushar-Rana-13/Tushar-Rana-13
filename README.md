@@ -1,7 +1,8 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Tushar Rana</h1>
 
-<!--<h1 align="center">Hi 👋, I'm Tushar Rana</h1>
-<h3 align="center">Computer Science Student | MERN Stack Developer | AI Enthusiast</h3>
+<h3 align="center">
+Computer Science Student | MERN Stack Developer | AI Enthusiast
+</h3>
 
 <p align="center">
 Building full-stack web applications, exploring AI/ML, and solving DSA problems every day.
@@ -13,7 +14,7 @@ Building full-stack web applications, exploring AI/ML, and solving DSA problems 
 
 - 🎓 B.Tech CSE Student
 - 🌱 Currently learning **Backend Development, System Design & DevOps**
-- 💻 Interested in **Full Stack Development, AI **
+- 💻 Interested in **Full Stack Development & AI**
 - 🚀 Goal: Build impactful software and contribute to real-world projects
 
 ---
@@ -44,22 +45,23 @@ Building full-stack web applications, exploring AI/ML, and solving DSA problems 
 
 ## 🚀 Featured Projects
 
-- 🛒 E-Commerce Platform (MERN)
+- 🛒 **E-Commerce Platform (MERN)**
   - Full-stack e-commerce application with authentication, product management, shopping cart, and order management.
 
-- 🏥 Medical Diagnosis using Machine Learning
+- 🏥 **Medical Diagnosis using Machine Learning**
   - Predicts diseases based on symptoms using Machine Learning and Streamlit.
 
-- 🛠 Local Service Booking System
+- 🛠 **Local Service Booking System**
   - MERN-based platform for booking local services with secure user authentication.
 
-- 🌦 Weather App
-  - Responsive React application using the OpenWeather API to display real-time weather information.
+- 🌦 **Weather App**
+  - Responsive React application using the OpenWeather API.
 
+---
 
 ## 🤝 Connect With Me
 
-- LinkedIn: linkedin.com/in/tushar-rana-0892ab320
+- LinkedIn: https://linkedin.com/in/tushar-rana-0892ab320
 
 ---
 
