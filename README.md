@@ -1,16 +1,66 @@
 ## Hi there 👋
 
-<!--
-**Tushar-Rana-13/Tushar-Rana-13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!--<h1 align="center">Hi 👋, I'm Tushar Rana</h1>
+<h3 align="center">Computer Science Student | MERN Stack Developer | AI Enthusiast</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+Building full-stack web applications, exploring AI/ML, and solving DSA problems every day.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech CSE Student
+- 🌱 Currently learning **Backend Development, System Design & DevOps**
+- 💻 Interested in **Full Stack Development, AI **
+- 🚀 Goal: Build impactful software and contribute to real-world projects
+
+---
+
+## 🛠 Tech Stack
+
+**Languages**
+
+`C++` `JavaScript` `Python` `HTML` `CSS`
+
+**Frontend**
+
+`React`
+
+**Backend**
+
+`Node.js` `Express.js`
+
+**Database**
+
+`MongoDB`
+
+**Tools**
+
+`Git` `GitHub` `Postman` `VS Code`
+
+---
+
+## 🚀 Featured Projects
+
+- 🛒 E-Commerce Platform (MERN)
+  - Full-stack e-commerce application with authentication, product management, shopping cart, and order management.
+
+- 🏥 Medical Diagnosis using Machine Learning
+  - Predicts diseases based on symptoms using Machine Learning and Streamlit.
+
+- 🛠 Local Service Booking System
+  - MERN-based platform for booking local services with secure user authentication.
+
+- 🌦 Weather App
+  - Responsive React application using the OpenWeather API to display real-time weather information.
+
+
+## 🤝 Connect With Me
+
+- LinkedIn: linkedin.com/in/tushar-rana-0892ab320
+
+---
+
+> *"Consistency beats intensity."* 🚀
