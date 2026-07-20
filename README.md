@@ -42,6 +42,11 @@ Building full-stack web applications, exploring AI/ML, and solving DSA problems 
 `Git` `GitHub` `Postman` `VS Code`
 
 ---
+## 🏆 LeetCode
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/cylRCQpnAf?theme=dark&font=Karma&ext=contest" />
+</p>
 
 ## 🚀 Featured Projects
 
